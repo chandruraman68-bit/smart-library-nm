@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library Workflow - ServiceNow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Library Request Workflow</h1>
+    <p>Powered by ServiceNow</p>
+</header>
+
+<nav>
+    <a href="#overview">Overview</a>
+    <a href="#workflow">Workflow</a>
+    <a href="#request">Request Book</a>
+</nav>
+
+<section id="overview">
+    <h2>Overview</h2>
+    <p>
+        This system automates library requests using ServiceNow. Users can request books,
+        track approvals, and receive notifications seamlessly.
+    </p>
+</section>
+
+<section id="workflow">
+    <h2>Workflow Steps</h2>
+    <div class="steps">
+        <div class="card">1. User submits request</div>
+        <div class="card">2. System validates request</div>
+        <div class="card">3. Librarian approval</div>
+        <div class="card">4. Book issued / rejected</div>
+        <div class="card">5. Notification sent</div>
+    </div>
+</section>
+
+<section id="request">
+    <h2>Request a Book</h2>
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Book Title</label>
+        <input type="text" placeholder="Enter book name" required>
+
+        <label>Priority</label>
+        <select>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Smart Library | ServiceNow Workflow Demo</p>
+</footer>
+
+</body>
+</html>
